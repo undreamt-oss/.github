@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="180" height="180" alt="Undreamt Logo" src="https://github.com/user-attachments/assets/f314821a-06c5-4a23-84f6-74dc765c963a" />
+<img width="180" height="180" alt="SQUARE-LOGO-BG-FILL" src="https://github.com/user-attachments/assets/04080dbb-c82e-484d-ac22-5e3d0404c888" />
 
 # Undreamt
 
