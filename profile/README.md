@@ -44,11 +44,9 @@ We operate with a transparent, iterative model—documenting our architectural d
 
 ## Ecosystem
 
-Undreamt's development ecosystem extends across dedicated organizations and collaborative initiatives.
+Undreamt's development ecosystem extends across independent organizations and collaborative initiatives.
 
-### [Orbit Projects](https://github.com/orbit-projects)
-
-A separate GitHub organization dedicated to developing and maintaining Orbit and its associated projects, libraries, and infrastructure.
+- **[Orbit Projects](https://github.com/orbit-projects)** — A separate engineering organization focused on developing and maintaining Orbit and its associated projects, libraries, and infrastructure.
 
 ## Contributing & Community
 
