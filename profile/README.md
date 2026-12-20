@@ -42,6 +42,14 @@ We operate with a transparent, iterative model—documenting our architectural d
 - **Transparent Maturity:** Clearly communicate whether a project is experimental, under active development, or production-ready.
 - **Accessible Collaboration:** Lower the barrier to entry through clear documentation and structured contribution workflows.
 
+## Ecosystem
+
+Undreamt's development ecosystem extends across dedicated organizations and collaborative initiatives.
+
+### [Orbit Projects](https://github.com/orbit-projects)
+
+A separate GitHub organization dedicated to developing and maintaining Orbit and its associated projects, libraries, and infrastructure.
+
 ## Contributing & Community
 
 Undreamt welcomes developers, researchers, designers, writers, and learners of all experience levels. Meaningful contributions extend beyond writing code—reporting bugs, improving documentation, testing releases, and participating in architectural discussions all help move projects forward.
